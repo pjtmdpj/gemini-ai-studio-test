@@ -1,0 +1,7 @@
+{
+  "name": "Murmur",
+  "description": "A real-time voice conversation agent inspired by Gemini Live, featuring instant transcription and hands-free interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
